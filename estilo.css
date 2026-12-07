@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #faf5f6;
+    color: #3d3135;
+    line-height: 1.6;
+}
+
+.menu {
+    background-color: #ffffff;
+    padding: 15px 0;
+    border-bottom: 2px solid #c98a98;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.menu a {
+    color: #4a3b40;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.menu a:hover {
+    color: #b56576;
+}
+
+.apresentacao {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 35px;
+    background-color: #ffffff;
+    border: 1px solid #ead8dc;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.foto-perfil {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #b56576;
+    margin-bottom: 15px;
+    background-color: #f3e6e9;
+}
+
+h1 {
+    color: #8c4a59;
+    font-size: 32px;
+}
+
+.subtitulo {
+    color: #b56576;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.descricao {
+    margin-bottom: 25px;
+    color: #54454a;
+}
+
+h3 {
+    color: #8c4a59;
+    margin-bottom: 10px;
+}
+
+.lista-simples {
+    list-style-position: inside;
+    text-align: left;
+    display: inline-block;
+    color: #3d3135;
+}
+
+.lista-simples li {
+    margin-bottom: 6px;
+}
+
+.conteudo {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 15px;
+}
+
+h2 {
+    color: #8c4a59;
+    margin: 30px 0 15px 0;
+    border-left: 4px solid #c98a98;
+    padding-left: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border: 1px solid #ead8dc;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ead8dc;
+}
+
+th {
+    background-color: #c98a98;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+tr:hover {
+    background-color: #f7eef0;
+}
+
+.rodape {
+    background-color: #f3e6e9;
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 50px;
+    border-top: 2px solid #c98a98;
+}
+
+.rodape h2 {
+    border: none;
+    padding: 0;
+    margin-top: 0;
+}
+
+.rodape a {
+    color: #8c4a59;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.rodape a:hover {
+    text-decoration: underline;
+}
